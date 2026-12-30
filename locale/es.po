@@ -149,3 +149,23 @@ msgstr "Tipo de relación activos"
 msgctxt "view:asset:"
 msgid "Relations"
 msgstr "Relaciones"
+
+msgctxt "field:asset.relation,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:asset.relation,string:"
+msgid "Asset Relation"
+msgstr "Relación activos"
+
+msgctxt "model:asset.relation.all,string:"
+msgid "Asset Relation All"
+msgstr "Relación activos"
+
+msgctxt "model:asset.relation.type,string:"
+msgid "Asset Relation Type"
+msgstr "Tipo de relación activos"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset_relation_all"
+msgid "User in company"
+msgstr "Usuario de la empresa"

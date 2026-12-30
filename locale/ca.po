@@ -149,3 +149,23 @@ msgstr "Tipus de relació d'actius"
 msgctxt "view:asset:"
 msgid "Relations"
 msgstr "Relacions"
+
+msgctxt "field:asset.relation,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:asset.relation,string:"
+msgid "Asset Relation"
+msgstr "Relació d'actius"
+
+msgctxt "model:asset.relation.all,string:"
+msgid "Asset Relation All"
+msgstr "Relació d'actius"
+
+msgctxt "model:asset.relation.type,string:"
+msgid "Asset Relation Type"
+msgstr "Tipus de relació d'actius"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset_relation_all"
+msgid "User in company"
+msgstr "Usuari de l'empresa"
